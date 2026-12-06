@@ -1,0 +1,24 @@
+# Configuração de cada implantação (tem os dados de conexão do seu Firebase)
+config.json
+.dev.vars
+.env*
+
+# Dependências e ferramentas
+node_modules/
+.wrangler/
+.firebase/
+*-debug.log
+firebase-debug.log*
+database-debug.log*
+
+# Testes
+tests/.cache/
+tests/capturas/
+__pycache__/
+
+# Nunca versione dados reais exportados pelo sistema
+cefarm-backup-*.json
+movimentacoes_*.csv
+
+.DS_Store
+Thumbs.db

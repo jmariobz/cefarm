@@ -1,0 +1,37 @@
+{
+  "firebase": {
+    "apiKey": "COLE_AQUI_A_CHAVE_WEB_DO_FIREBASE",
+    "authDomain": "SEU-PROJETO.firebaseapp.com",
+    "databaseURL": "https://SEU-PROJETO-default-rtdb.firebaseio.com",
+    "projectId": "SEU-PROJETO",
+    "appId": "COLE_AQUI_O_APP_ID"
+  },
+
+  "marca": {
+    "nome": "Farmácia Municipal",
+    "subtitulo": "Sistema de Gestão de Estoque",
+    "orgao": "Secretaria Municipal de Saúde de Exemplo (UF)",
+    "cnpj": "",
+    "endereco": "",
+    "email": "",
+    "logos": [],
+    "corPrimaria": "#e11d48"
+  },
+
+  "unidades": [
+    { "id": "basica",     "nome": "Farmácia Básica",     "curto": "Básica",     "icone": "pill",     "cor": "green",  "emoji": "💊" },
+    { "id": "hospitalar", "nome": "Farmácia Hospitalar", "curto": "Hospitalar", "icone": "hospital", "cor": "blue",   "emoji": "🏥" },
+    { "id": "caps",       "nome": "Farmácia do CAPS",    "curto": "CAPS",       "icone": "brain",    "cor": "purple", "emoji": "🧠" }
+  ],
+
+  "lgpd": {
+    "controlador": "Prefeitura Municipal de Exemplo, por meio da Secretaria Municipal de Saúde",
+    "encarregado": "Nome do encarregado designado",
+    "contato": "e-mail ou telefone do encarregado",
+    "retencao": "Prazo de guarda definido pelo órgão"
+  },
+
+  "estoqueInicial": "",
+  "inatividadeMin": 15,
+  "sessao": "aba"
+}

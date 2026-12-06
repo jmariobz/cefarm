@@ -1,0 +1,1275 @@
+{
+ "_leia": "Lista de exemplo para carregar o estoque inicial. Cada chave é o id de uma unidade (igual ao config.json). Itens entram com quantidade 0; ajuste pelo sistema.",
+ "basica": [
+  {
+   "nome": "Acetilcisteína 40mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Ácido Acetilsalicílico 100mg",
+   "categoria": "Analgésico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Ácido Fólico 5mg",
+   "categoria": "Vitamina / Suplemento",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Albendazol 400mg",
+   "categoria": "Antiparasitário",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Albendazol 40mg/ml",
+   "categoria": "Antiparasitário",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Ambroxol 15mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Ambroxol 30mg/5ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Amoxicilina 500mg",
+   "categoria": "Antibiótico",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Anlodipino 10mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Anlodipino 5mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Atenolol 25mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Atenolol 50mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Azitromicina 40mg/ml",
+   "categoria": "Antibiótico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Bisoprolol 2,5mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Captopril 25mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Carbonato de Cálcio 1.250mg",
+   "categoria": "Vitamina / Suplemento",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Cefalexina 50mg/ml",
+   "categoria": "Antibiótico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Cefalexina 500mg",
+   "categoria": "Antibiótico",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Ciprofloxacino 500mg",
+   "categoria": "Antibiótico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Complexo B Xarope",
+   "categoria": "Vitamina / Suplemento",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Concor 5mg (Bisoprolol)",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Dexametasona 1mg/g",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Bisnaga",
+   "unidade": "Bisnaga"
+  },
+  {
+   "nome": "Dexclorfeniramina 0,4mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Dipirona 500mg",
+   "categoria": "Analgésico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Dipirona 500mg/ml",
+   "categoria": "Analgésico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Enalapril 20mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Espironolactona 25mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Fita p/ Glicemia c/50und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Fluconazol 150mg",
+   "categoria": "Antibiótico",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Forxiga 10mg (Dapagliflozina)",
+   "categoria": "Antidiabético",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Glibenclamida 5mg",
+   "categoria": "Antidiabético",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Hidroclorotiazida 25mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Hidróxido de Alumínio 60mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Holmes H 40mg+12,5mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Ibuprofeno 100mg/ml",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Ibuprofeno 50mg/ml",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Ibuprofeno 600mg",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Ivermectina 6mg",
+   "categoria": "Antiparasitário",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Loratadina 1mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Losartana 50mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Mebendazol 100mg",
+   "categoria": "Antiparasitário",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Metformina 500mg",
+   "categoria": "Antidiabético",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Metformina 850mg",
+   "categoria": "Antidiabético",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Metildopa 250mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Metoprolol 25mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Metronidazol 400mg",
+   "categoria": "Antibiótico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Metronidazol + Nistatina 100mg/g",
+   "categoria": "Antibiótico",
+   "apresentacao": "Bisnaga",
+   "unidade": "Bisnaga"
+  },
+  {
+   "nome": "Miconazol 20mg/g Creme Vaginal",
+   "categoria": "Antibiótico",
+   "apresentacao": "Bisnaga",
+   "unidade": "Bisnaga"
+  },
+  {
+   "nome": "Neomicina 5mg/g",
+   "categoria": "Antibiótico",
+   "apresentacao": "Bisnaga",
+   "unidade": "Bisnaga"
+  },
+  {
+   "nome": "Nifedipino 10mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Nifedipino 20mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Nistatina 25.000ui/g",
+   "categoria": "Antibiótico",
+   "apresentacao": "Bisnaga",
+   "unidade": "Bisnaga"
+  },
+  {
+   "nome": "Novanlo 2,5mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Olmesartana 40mg+25mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Omeprazol 20mg",
+   "categoria": "Outro",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Paracetamol 200mg/ml",
+   "categoria": "Analgésico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Paracetamol 500mg",
+   "categoria": "Analgésico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Rosuvastatina 20mg",
+   "categoria": "Outro",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Secnidazol 1000mg",
+   "categoria": "Antibiótico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Seringa 1ml c/agulha",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Simeticona 75mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Sinvastatina 20mg",
+   "categoria": "Outro",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Sinvastatina 40mg",
+   "categoria": "Outro",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Sulfato Ferroso",
+   "categoria": "Vitamina / Suplemento",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Triplixan 10+2,5+5mg",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  }
+ ],
+ "hospitalar": [
+  {
+   "nome": "Ácido Tranexâmico 50mg/ml 5ml",
+   "categoria": "Outro",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Adrenalina 1mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Aminofilina 24mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Ampicilina Inj",
+   "categoria": "Antibiótico",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Benzilpenicilina 1.200.000 UI",
+   "categoria": "Antibiótico",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Butil Escopolamina + Dipirona 4mg+500mg",
+   "categoria": "Analgésico",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Ceftriaxona 1g Inj",
+   "categoria": "Antibiótico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Cetoprofeno 50mg/ml 2ml Inj",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Cimetidina Inj",
+   "categoria": "Outro",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Complexo B 2ml Inj",
+   "categoria": "Vitamina / Suplemento",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Dexametasona 4mg/ml 2,5ml Inj",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Diazepam 5mg/ml Inj",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Diclofenaco Gel",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Bisnaga",
+   "unidade": "Bisnaga"
+  },
+  {
+   "nome": "Diclofenaco Sódico 25mg/ml 3ml",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Dipirona 500mg/ml 2ml",
+   "categoria": "Analgésico",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Enoxaparina 20mg/ml Inj",
+   "categoria": "Outro",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Fenobarbital 200mg/ml",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Fenitoína 50mg/ml",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Furosemida 10mg/ml",
+   "categoria": "Antihipertensivo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Heparina 500mg",
+   "categoria": "Outro",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Hidrocortisona 500mg",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Ipratrópio Gotas",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Meropenen 1g",
+   "categoria": "Antibiótico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Metronidazol 500mg/100ml",
+   "categoria": "Antibiótico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Morfina 10mg/ml Inj",
+   "categoria": "Analgésico",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Ondansetrona 2mg/ml IV",
+   "categoria": "Outro",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Prometazina 25mg/ml",
+   "categoria": "Outro",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Salbutamol Xarope",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Simeticona Gotas",
+   "categoria": "Outro",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Tenoxicam 40mg Inj",
+   "categoria": "Anti-inflamatório",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Tramadol 50mg/ml Inj",
+   "categoria": "Analgésico",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Vitamina C 500mg Inj",
+   "categoria": "Vitamina / Suplemento",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Água p/ Injeção 10ml amp",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Água p/ Injeção 500ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Agulha 40x12 18G",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Álcool 70%",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Aparelho de Glicemia On-call Plus",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Aparelho de Pressão Digital",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Atadura 10cm pct/12und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Pct",
+   "unidade": "Pct"
+  },
+  {
+   "nome": "Atadura 15cm pct/12und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Pct",
+   "unidade": "Pct"
+  },
+  {
+   "nome": "Bisturi 20",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Bolsa Coletora de Urina",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Cateter 22",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Cateter 24",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Compressa de Gases 9 fios",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Pct",
+   "unidade": "Pct"
+  },
+  {
+   "nome": "Descartex 20L",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Equipo Macrogotas cx/500",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Equipo Multivias",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Esparadrapo 10cm x 4,5m",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Filme p/ Raio X 24x30",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Filme p/ Raio X 35x35",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Filme p/ Raio X 35x43",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Fita p/ Glicemia On-call cx/50und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Glicose 50% 10ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Ampola",
+   "unidade": "Ampola"
+  },
+  {
+   "nome": "Luva Cirúrgica 7.0",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Par",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Luva M cx/100und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Luva P cx/100und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Máscara Descartável cx/50und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Máscara p/ Nebulização Adulta",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Máscara p/ Nebulização Infantil",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Algodão Rolo 500g",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Rolo",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Oxímetro de Dedo",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Papel Grau Cirúrgico 120x100mm",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Rolo",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Ringer c/ Lactato 500ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Saco de Lixo Infectante 100L",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Scalp 23",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Seringa 3ml c/agulha",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Seringa 5ml c/agulha",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Seringa 10ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Seringa 20ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Sonda Foley N12",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Sonda Foley N16",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Sonda Foley N20",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Soro Fisiológico 0,9% 250ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Soro Glicosado 5% 250ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Soro Glicosado 5% 500ml",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Termômetro Digital",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Touca Descartável pct/100und",
+   "categoria": "Material / Insumo",
+   "apresentacao": "Pct",
+   "unidade": "Pct"
+  },
+  {
+   "nome": "ASLO",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Cálice de Plástico",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Fator Reumatoide",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Lâmina 22x22 cx/100",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "M-53D Diluent",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Ponteira Amarela",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "TGP",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  },
+  {
+   "nome": "Teste HIV",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Hepatite B",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Hepatite C",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Rápido Beta HCG",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Rápido Citomegalovírus",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Rápido Dengue IGG/IGM",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Rubéola",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Teste Toxoplasmose",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Tubo Amarelo c/ Gel Separador",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "Tubo EDTA",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Unidade",
+   "unidade": "Unidade"
+  },
+  {
+   "nome": "VDRL",
+   "categoria": "Insumo Laboratorial",
+   "apresentacao": "Caixa",
+   "unidade": "Caixa"
+  }
+ ],
+ "caps": [
+  {
+   "nome": "Ácido Valproico 500mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Alprazolam 0,5mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Alprazolam 1mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Alprazolam 2mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Amitriptilina 10mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Amitriptilina 25mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Aripiprazol 10mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Biquiz 15mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Bromazepam 3mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Bupropiona 150mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Bupropiona 300mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Carbamazepina 200mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Carbonato de Lítio 300mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Carbonato de Lítio 450mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Clonazepam 2mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Clonazepam 2,5mg/ml",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Depakene 500mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Diazepam 10mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Divalproato de Sódio 500mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Donepezila 5mg",
+   "categoria": "Outro",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Escitalopram 10mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Escitalopram 20mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Fenobarbital 100mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Fenergan 25mg (Prometazina)",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Fenitoína 100mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Fluoxetina 20mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Naltrexona 50mg",
+   "categoria": "Outro",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Neozine 100mg (Levomepromazina)",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Oxcarbazepina 300mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Paroxetina 20mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Pregabalina 25mg",
+   "categoria": "Outro",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Pregabalina 75mg",
+   "categoria": "Outro",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Pregabalina 150mg",
+   "categoria": "Outro",
+   "apresentacao": "Cápsula",
+   "unidade": "Cápsula"
+  },
+  {
+   "nome": "Quetiapina 25mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Quetiapina 50mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Quetiapina 100mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Quetiapina 200mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Risperidona 1mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Risperidona 1mg/ml",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Risperidona 2mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Risperidona 3mg",
+   "categoria": "Psicotrópico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Sertralina 25mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Sertralina 50mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Sertralina 100mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Topiramato 25mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Topiramato 50mg",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Trazodona 50mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Trazodona 150mg",
+   "categoria": "Antidepressivo",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  },
+  {
+   "nome": "Valproato de Sódio 50mg/ml",
+   "categoria": "Anticonvulsivante",
+   "apresentacao": "Frasco",
+   "unidade": "Frasco"
+  },
+  {
+   "nome": "Zolpidem 10mg",
+   "categoria": "Ansiolítico",
+   "apresentacao": "Comprimido",
+   "unidade": "Comprimido"
+  }
+ ]
+}

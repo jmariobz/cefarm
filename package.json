@@ -1,0 +1,33 @@
+{
+  "name": "cefarm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CEFarM: Controle de Estoque de Farmácias Municipais. Estoque e dispensação de medicamentos para a rede pública, com login individual e medidas da LGPD.",
+  "author": "José Mário Bezerra de Menezes Neto",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jmariobz/cefarm.git"
+  },
+  "homepage": "https://github.com/jmariobz/cefarm#readme",
+  "keywords": [
+    "farmácia",
+    "estoque",
+    "sus",
+    "saúde pública",
+    "lgpd",
+    "firebase",
+    "white-label"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "npm run test:regras && npm run test:e2e",
+    "test:regras": "firebase emulators:exec --only database --project demo-cefarm \"node tests/regras.test.mjs\"",
+    "test:e2e": "firebase emulators:exec --only database,auth --project demo-cefarm \"python3 tests/e2e.py\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^3.0.4",
+    "firebase": "10.14.1",
+    "firebase-tools": "^13.35.1"
+  }
+}
